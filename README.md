@@ -40,6 +40,12 @@ python3 -m http.server 8080
 
 Then open `http://localhost:8080/`.
 
+## AI-assisted web development
+
+Read [AGENTS.md](AGENTS.md) for repository engineering standards, and [Modern Web Guidance](docs/modern-web-guidance.md) for the development-only CLI setup and workflow. The project adapter supports repository-aware coding agents through a shared search/retrieve process. See the [modernization baseline and plan](docs/modernization-plan.md) for proposed improvements.
+
+The tooling is optional for serving the production site. No build step or frontend runtime dependency is introduced.
+
 ## Cloudflare Pages deployment
 
 Use Cloudflare Pages with:
