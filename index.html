@@ -1,25 +1,284 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090e19"><meta name="description" content="Itamar Lev — software, AI experiments, travel, health and tools built to be used."><title>Itamar Lev — The Digital Playground</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Itamar Lev — software, AI experiments, travel, health and tools built to be used.">
+<title>Itamar Lev — The Digital Playground</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-:root{--bg:#090e19;--panel:#111827;--line:#2a3445;--text:#f5f6f7;--muted:#a3afc1;--mint:#b7f7d9;--lav:#c8b8ff;--yellow:#f6dd99}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}a{text-decoration:none;color:inherit}button,a{ -webkit-tap-highlight-color:transparent }a:focus-visible{outline:3px solid var(--mint);outline-offset:4px}body:before{content:"";position:absolute;top:0;left:0;width:100%;height:880px;background:radial-gradient(ellipse at 76% 26%,#53398a38 0%,transparent 38%),radial-gradient(ellipse at 23% 17%,#1c716047,transparent 38%);pointer-events:none;z-index:-1}.container{max-width:1230px;margin:auto;padding:0 30px}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:29px 0;border-bottom:1px solid #ffffff24}.logo{font-family:'Space Grotesk';font-size:22px;font-weight:700;letter-spacing:-1px}.logo span{color:#b7f7d9}.navlinks{display:flex;align-items:center;gap:32px;color:#c1c9d7;font-size:14px}.navlinks a:hover{color:#fff}.navcta{border:1px solid #7f8c9d;padding:10px 17px;border-radius:100px;color:white}.navcta:hover{background:#ffffff15}.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:65px;align-items:center;min-height:630px;padding:80px 0 100px}.eyebrow,.tiny{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2.5px;color:var(--mint)}.eyebrow{display:flex;align-items:center;gap:12px}.dot{height:8px;width:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 6px #b7f7d919}.hero h1{font-family:'Space Grotesk';font-size:clamp(62px,7.8vw,114px);font-weight:600;line-height:.98;letter-spacing:-6px;margin:28px 0 29px}.hero h1 i{font-style:normal;background:linear-gradient(110deg,#baf9dd 10%,#b9dcff 48%,#cebaff 90%);color:transparent;background-clip:text}.hero p{font-size:19px;max-width:560px;line-height:1.7;color:#b8c4d6;margin-bottom:34px}.buttons{display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-flex;gap:22px;align-items:center;justify-content:center;border:1px solid #596779;border-radius:12px;padding:15px 20px;font-weight:700;font-size:14px;transition:.2s}.button:hover{transform:translateY(-3px);border-color:#c6f5dc}.button.primary{background:var(--mint);color:#10251f;border-color:var(--mint)}.feature-art{min-height:425px;border:1px solid #4b566c;border-radius:28px;position:relative;overflow:hidden;background:linear-gradient(145deg,#1c2937,#19172a 50%,#1b3840);box-shadow:0 30px 90px #0006}.feature-art:before{content:"";width:340px;height:340px;border-radius:50%;position:absolute;left:50%;top:43%;transform:translate(-50%,-50%);border:1px solid #9abec86e;box-shadow:0 0 0 40px #c0dbec0b,0 0 0 90px #c0dbec08}.art-ring{position:absolute;width:235px;height:235px;border-radius:50%;left:50%;top:42%;transform:translate(-50%,-50%);background:radial-gradient(circle at 28% 25%,#9efad7,#7772c4 47%,#243451 76%);box-shadow:inset -15px -22px 50px #1a153b,0 25px 70px #86a4ca47}.art-ring:after{content:"IL";font:700 92px 'Space Grotesk';color:#f3f5ffb8;position:absolute;inset:0;display:grid;place-items:center;letter-spacing:-10px;padding-right:12px}.art-top{position:absolute;top:27px;left:28px;right:28px;display:flex;justify-content:space-between;align-items:center;font-family:'Space Grotesk';font-size:12px;color:#b7cbda}.art-status{padding:7px 11px;border-radius:99px;border:1px solid #a9f0d28a;color:#b7f7d9}.art-bottom{position:absolute;bottom:24px;left:25px;right:25px;border:1px solid #8b96aa59;background:#101828b8;backdrop-filter:blur(14px);padding:16px 19px;border-radius:16px;display:flex;align-items:center;justify-content:space-between;gap:8px}.art-bottom strong{font:600 17px 'Space Grotesk'}.art-bottom small{display:block;color:#afbfd0;margin-top:4px}.art-arrow{font-size:22px;color:#b7f7d9}.divider{border-top:1px solid #344053;padding-top:17px;display:flex;gap:20px;justify-content:space-between;align-items:center;color:#8e9aac;font:12px 'Space Grotesk';letter-spacing:1.5px;text-transform:uppercase}.divider span:last-child{color:#cbd4df}.section{padding:88px 0 30px}.section-head{display:flex;justify-content:space-between;gap:35px;align-items:end;margin-bottom:36px}.section h2{font:600 clamp(35px,4vw,53px)/1.1 'Space Grotesk';letter-spacing:-2px;margin:13px 0 0}.section-head p{color:#aebdd0;max-width:350px;line-height:1.65;font-size:15px;margin:0}.projects{display:grid;grid-template-columns:repeat(12,1fr);gap:17px}.card{grid-column:span 4;min-height:312px;border:1px solid #364155;border-radius:20px;overflow:hidden;position:relative;padding:27px;display:flex;flex-direction:column;justify-content:space-between;background:#15202b;transition:transform .2s,border-color .2s,box-shadow .2s}.card:hover{transform:translateY(-5px);border-color:#adb7c8;box-shadow:0 25px 55px #0005}.card.wide{grid-column:span 8}.card .category{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#c9d1de}.card h3{font:600 clamp(25px,3vw,37px)/1.12 'Space Grotesk';letter-spacing:-1.2px;margin:14px 0 12px;max-width:480px}.card p{font-size:14px;line-height:1.65;color:#c3ccda;max-width:460px;margin:0}.card-bottom{display:flex;justify-content:space-between;align-items:center;gap:9px;padding-top:25px;font-size:12px;color:#d4e0ed}.tag{border:1px solid #b3c3d563;border-radius:99px;padding:5px 11px}.card-arrow{display:grid;place-items:center;width:40px;height:40px;border:1px solid #b1c7d679;border-radius:50%;font-size:21px;transition:.2s}.card:hover .card-arrow{background:#f6f7f9;color:#14202b}.card.ai{background:radial-gradient(circle at 85% 15%,#5b4489a0,transparent 48%),linear-gradient(145deg,#25213e,#162833)}.card.ai .category{color:#d3c3ff}.card.ai:after{content:"✳";position:absolute;left:55%;top:0;transform:rotate(-20deg);font-size:235px;line-height:1;color:#c0abff0f;pointer-events:none}.card.thoughts{background:radial-gradient(circle at 90% 4%,#2e807570,transparent 48%),#15312f}.card.interview{background:linear-gradient(140deg,#222d44,#172236)}.card.trip{background:radial-gradient(circle at 82% 12%,#a56e4a6c,transparent 45%),#2c2929}.card.bulgaria{background:radial-gradient(circle at 90% 5%,#6987a75c,transparent 40%),#1b2c39}.card.health{background:linear-gradient(145deg,#173a37,#18302e)}.card.dash{background:linear-gradient(145deg,#28384b,#1a2a39)}.card.radio{background:radial-gradient(circle at 88% 8%,#3f8a6f6c,transparent 45%),#13231f}.card *{position:relative;z-index:1}.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:115px 0 100px}.about h2{font:600 clamp(35px,4vw,54px)/1.18 'Space Grotesk';letter-spacing:-2px;margin:17px 0}.about h2 span{color:var(--mint)}.about p{line-height:1.8;color:#b0bfd2}.about-box{padding:35px;background:#121d2c;border:1px solid #364155;border-radius:22px}.about-row{display:flex;gap:17px;padding:17px 0;border-bottom:1px solid #303d4f}.about-row:last-child{border:0}.about-row b{color:#b7f7d9;font:600 24px 'Space Grotesk';width:40px}.about-row strong{display:block;margin-bottom:6px}.about-row small{color:#95a9c0;line-height:1.5;display:block}.footer{padding:26px 0 45px;border-top:1px solid #344053;display:flex;justify-content:space-between;gap:15px;color:#8d9fb4;font-size:13px}.footer a:hover{color:white}
-@media(max-width:900px){.hero{gap:25px;grid-template-columns:1fr;min-height:unset;padding:70px 0}.feature-art{min-height:320px}.hero h1{letter-spacing:-3px}.card,.card.wide{grid-column:span 6}.about{gap:25px}.navlinks{gap:14px}}@media(max-width:600px){.container{padding:0 20px}.nav{padding:20px 0}.navlinks a:not(.navcta){display:none}.hero{padding:65px 0 55px}.hero h1{font-size:64px;letter-spacing:-3px}.hero p{font-size:16px}.feature-art{min-height:300px}.art-ring{height:176px;width:176px}.art-ring:after{font-size:70px}.section{padding-top:60px}.section-head{display:block}.section-head p{margin-top:20px}.card,.card.wide{grid-column:span 12;min-height:285px}.about{grid-template-columns:1fr;padding:75px 0}.divider{font-size:10px}.footer{flex-direction:column}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.button{transition:none}}
-</style></head><body id="top"><div class="container">
-<header class="nav"><a class="logo" href="/">itamar<span>lev.</span></a><nav class="navlinks" aria-label="Primary navigation"><a href="#projects">Projects</a><a href="/radio/">Radio</a><a href="#about">About the lab</a><a href="/ai/digital-twin-studio/" class="navcta">Explore AI Lab ↗</a></nav></header>
-<main>
-<section class="hero"><div><div class="eyebrow"><span class="dot"></span> THE PERSONAL LAB OF ITAMAR LEV</div><h1>Curious mind.<br><i>Useful things.</i></h1><p>I build things to solve real problems. AI experiments, tools for everyday life, travel experiences and practical guides — all in one evolving digital playground.</p><div class="buttons"><a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a><a class="button" href="/ai/digital-twin-studio/">Latest build: Digital Twin <span aria-hidden="true">→</span></a></div></div><a class="feature-art" href="/ai/digital-twin-studio/" aria-label="Explore the Digital Twin Studio project"><div class="art-top"><span>ITAMAR / LAB_01</span><span class="art-status">● AI IN PROGRESS</span></div><div class="art-ring"></div><div class="art-bottom"><div><strong>Digital Twin Studio</strong><small>From AI avatar to autonomous video agents</small></div><span class="art-arrow" aria-hidden="true">↗</span></div></a></section>
-<div class="divider"><span>CODE · CURIOSITY · REAL LIFE</span><span>SCROLL TO EXPLORE ↓</span></div>
-<section class="section" id="projects"><div class="section-head"><div><div class="tiny">SELECTED WORK / 2026</div><h2>Things I've built.</h2></div><p>Not concepts or mockups. Real guides, experiments and tools you can open, use and explore.</p></div><div class="projects">
-<a class="card ai wide" href="/ai/digital-twin-studio/"><div><div class="category">01 / FEATURED · AI & AUTOMATION</div><h3>Build your own<br>Digital Twin Studio</h3><p>An interactive step-by-step roadmap to creating your AI avatar, generating videos with agents and turning it into a SaaS business.</p></div><div class="card-bottom"><span class="tag">12 hands-on steps</span><span class="card-arrow" aria-hidden="true">↗</span></div></a>
-<a class="card thoughts" href="/thoughts-assistant/"><div><div class="category">02 / PRODUCTIVITY</div><h3>Thoughts<br>Assistant</h3><p>Capture thoughts, stay connected to people and keep the important things from slipping away.</p></div><div class="card-bottom"><span class="tag">Personal tool</span><span class="card-arrow" aria-hidden="true">↗</span></div></a>
-<a class="card interview" href="/interviews/"><div><div class="category">03 / CAREER & ENGINEERING</div><h3>Interview<br>Lab</h3><p>Technical interview preparation, system design and leadership insights.</p></div><div class="card-bottom"><span class="tag">Learning hub</span><span class="card-arrow" aria-hidden="true">↗</span></div></a>
-<a class="card trip wide" href="/trips/zurich-black-forest-alsace-2026/"><div><div class="category">04 / TRAVEL ATLAS</div><h3>Zurich, Black Forest<br>& Alsace</h3><p>Eleven days, three countries. An interactive family road-trip guide with maps, places and flexible daily plans.</p></div><div class="card-bottom"><span class="tag">Interactive travel guide</span><span class="card-arrow" aria-hidden="true">↗</span></div></a>
-<a class="card bulgaria" href="/trips/bulgaria-2026/"><div><div class="category">05 / TRAVEL ATLAS</div><h3>Bulgaria<br>Family Trip</h3><p>Practical routes, day-by-day plans and navigation through Bulgaria.</p></div><div class="card-bottom"><span class="tag">Travel guide</span><span class="card-arrow" aria-hidden="true">↗</span></div></a>
-<a class="card health" href="/health/fmd-5-day-guide/"><div><div class="category">06 / WELLNESS</div><h3>FMD<br>Guide</h3><p>A structured five-day vegan fasting-mimicking plan, in Hebrew.</p></div><div class="card-bottom"><span class="tag">Health guide</span><span class="card-arrow" aria-hidden="true">↗</span></div></a>
-<a class="card health" href="/health/strength-and-fat-loss/"><div><div class="category">09 / WELLNESS · INTERACTIVE</div><h3>Strength &amp;<br>Fat Loss</h3><p>Personal Hebrew guide: flexible fasting, vegan protein, evening habits and progress tracking.</p></div><div class="card-bottom"><span class="tag">Interactive tracker</span><span class="card-arrow" aria-hidden="true">↗</span></div></a>
-<a class="card dash" href="/health/dash-14-day-guide/"><div><div class="category">07 / WELLNESS</div><h3>DASH<br>Guide</h3><p>A 14-day plan for nutrition, movement and healthier habits.</p></div><div class="card-bottom"><span class="tag">Health guide</span><span class="card-arrow" aria-hidden="true">↗</span></div></a>
-<a class="card radio" href="/radio/"><div><div class="category">08 / EVERYDAY TOOL</div><h3>Israeli Radio<br>Stations</h3><p>A clean, ad-free directory of Israel's main public, commercial and regional radio stations, in Hebrew.</p></div><div class="card-bottom"><span class="tag">No ads</span><span class="card-arrow" aria-hidden="true">↗</span></div></a>
-</div></section>
-<section class="about" id="about"><div><div class="tiny">BEHIND THE PROJECTS</div><h2>Build. Learn.<br><span>Make it useful.</span></h2><p>I'm a software engineering leader with a passion for AI, product thinking and experimenting with new ideas. This space is where experiments become practical things — sometimes a tool, sometimes a guide, sometimes an entire system.</p><a class="button" href="#projects">Browse the collection ↗</a></div><div class="about-box"><div class="about-row"><b>01</b><div><strong>AI & Software</strong><small>Agents, automation and product experiments</small></div></div><div class="about-row"><b>02</b><div><strong>Life & Exploration</strong><small>Travel, health and things worth learning</small></div></div><div class="about-row"><b>03</b><div><strong>Tools that last</strong><small>Useful experiences, not just ideas</small></div></div></div></section></main>
-<footer class="footer"><span>© 2026 Itamar Lev · Built with curiosity.</span><a href="#top">Back to top ↑</a></footer></div></body></html>
+:root{
+  --ink:#111a35;--muted:#4a5575;--paper:#fff;--line:#dfe3f0;
+  --agents:#2445e0;--agents-bg:#edf1ff;
+  --travel:#b4420a;--travel-bg:#fff2e6;
+  --health:#0b7449;--health-bg:#e9f8ef;
+  --daily:#6b32c9;--daily-bg:#f4eefe;
+  --display:'Space Grotesk',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a:focus-visible{outline:3px solid var(--agents);outline-offset:3px}
+h1,h2,h3,p,ol,ul{margin:0}
+ol,ul{list-style:none;padding:0}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:28px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:9}
+.skip:focus{left:8px}
+
+.nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;padding-block:20px}
+.logo{font:700 22px var(--display);letter-spacing:-1px}
+.logo span{color:var(--agents)}
+.nav nav{display:flex;flex-wrap:wrap;gap:4px 26px;font-weight:500;font-size:15px}
+.nav nav a{padding-block:6px;border-bottom:2px solid transparent;color:var(--muted)}
+.nav nav a:hover{color:var(--ink);border-color:currentColor}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;padding-block:56px 72px}
+.hero h1{font:700 clamp(52px,7vw,92px)/1 var(--display);letter-spacing:-.05em}
+.hero h1 em{font-style:normal;color:var(--agents);display:block}
+.hero p{margin-top:24px;max-width:500px;font-size:18px;color:var(--muted)}
+.index{border-top:2px solid var(--ink)}
+.index a{display:grid;grid-template-columns:14px 1fr auto;gap:4px 16px;align-items:center;padding-block:18px;border-bottom:1px solid var(--line)}
+.index i{width:14px;height:14px;border-radius:4px;background:var(--c)}
+.index strong{font:600 21px var(--display)}
+.index small{grid-column:2;color:var(--muted);font-size:14px;line-height:1.5}
+.index b{grid-area:1/3/3/4;color:var(--c);font-size:20px;transition:transform .2s}
+.index a:hover strong{color:var(--c)}
+.index a:hover b{transform:translateY(4px)}
+
+.agents{--c:var(--agents);--bg:var(--agents-bg)}
+.travel{--c:var(--travel);--bg:var(--travel-bg)}
+.health{--c:var(--health);--bg:var(--health-bg)}
+.daily{--c:var(--daily);--bg:var(--daily-bg)}
+
+.band{background:var(--bg);padding-block:72px;scroll-margin-top:12px}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:16px 64px;align-items:end;margin-bottom:36px}
+.head h2{font:700 clamp(34px,4.4vw,52px)/1.08 var(--display);letter-spacing:-.035em}
+.head h2 span{display:block;color:var(--c);font:700 15px/1.6 'DM Sans',sans-serif;letter-spacing:0;margin-bottom:8px}
+.head p{color:var(--muted);max-width:440px}
+
+.feature{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;background:var(--paper);border-radius:24px;padding:44px;box-shadow:0 24px 60px -30px #2445e066;margin-bottom:28px}
+.feature h3{font:700 clamp(30px,3.6vw,44px)/1.08 var(--display);letter-spacing:-.03em;margin-bottom:16px}
+.feature>div>p{color:var(--muted);font-size:17px}
+.lock{display:inline-block;font-size:13px;font-weight:700;border:1.5px solid currentColor;border-radius:99px;padding:1px 11px;color:var(--c);white-space:nowrap}
+.feature .lock{margin-bottom:18px}
+.button{display:inline-block;margin-top:28px;background:var(--c);color:#fff;font-weight:700;border-radius:12px;padding:14px 22px;transition:transform .2s,box-shadow .2s}
+.button:hover{transform:translateY(-2px);box-shadow:0 12px 24px -12px var(--c)}
+.note{display:block;margin-top:12px;font-size:13px;color:var(--muted)}
+.flow{counter-reset:step;align-self:center}
+.flow li{counter-increment:step;position:relative;padding:0 0 22px 52px}
+.flow li:before{content:counter(step);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--bg);color:var(--c);font:700 15px var(--display)}
+.flow li:after{content:"";position:absolute;left:16px;top:38px;bottom:4px;width:2px;background:#c5cffb}
+.flow li:last-child{padding-bottom:0}
+.flow li:last-child:after{display:none}
+.flow li:last-child:before{background:var(--c);color:#fff}
+.flow strong{display:block;font-size:16px;line-height:1.4}
+.flow span{display:block;font-size:14px;color:var(--muted);line-height:1.5}
+
+.rows{border-top:2px solid var(--ink)}
+.rows a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) 170px 28px;gap:10px 28px;align-items:center;padding:24px 8px;border-bottom:1px solid #111a3524;transition:background .2s}
+.rows a:hover{background:var(--paper)}
+.rows h3{font:600 23px/1.2 var(--display);letter-spacing:-.02em}
+.rows p{color:var(--muted);font-size:15px;line-height:1.55}
+.meta{font-size:13px;font-weight:600;color:var(--c)}
+.go{color:var(--c);font-size:22px;text-align:right}
+
+.route a{grid-template-columns:28px minmax(0,1fr) minmax(0,1.3fr) 170px 28px;position:relative}
+.stop{align-self:stretch;position:relative;min-height:40px}
+.stop:before{content:"";position:absolute;left:6px;top:-24px;bottom:-24px;border-left:3px dotted #e3a076}
+.stop:after{content:"";position:absolute;left:0;top:50%;width:15px;height:15px;margin-top:-8px;border-radius:50%;background:var(--paper);border:4px solid var(--c)}
+.route li:first-child .stop:before{top:50%}
+.route li:last-child .stop:before{bottom:50%}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:16px 64px;padding-block:80px}
+.about h2{font:700 clamp(32px,4vw,48px)/1.12 var(--display);letter-spacing:-.035em}
+.about h2 span{color:var(--agents)}
+.about p{color:var(--muted);font-size:17px}
+.footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+
+@media(max-width:860px){
+  .hero,.head,.feature,.about{grid-template-columns:minmax(0,1fr)}
+  .hero{gap:40px;padding-block:32px 48px}
+  .feature{gap:36px;padding:28px}
+  .rows a{grid-template-columns:minmax(0,1fr) 24px;gap:8px 16px}
+  .rows h3,.rows p,.rows .meta{grid-column:1}
+  .rows .go{grid-area:1/2}
+  .route a{grid-template-columns:20px minmax(0,1fr) 24px}
+  .route h3,.route p,.route .meta{grid-column:2}
+  .route .go{grid-area:1/3}
+  .route .stop{grid-area:1/1/4/2}
+}
+@media(max-width:520px){
+  .wrap{padding-inline:20px}
+  .band{padding-block:52px}
+  .nav nav{gap:2px 18px;width:100%}
+  .feature{padding:22px;border-radius:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap nav">
+  <a class="logo" href="/">itamar<span>lev.</span></a>
+  <nav aria-label="Primary navigation">
+    <a href="#agents">Agents</a>
+    <a href="#travel">Travel</a>
+    <a href="#health">Health</a>
+    <a href="#tools">Tools</a>
+    <a href="/radio/">Radio</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main id="main">
+<div class="wrap hero">
+  <div>
+    <h1>Curious mind. <em>Useful things.</em></h1>
+    <p>I build things to solve real problems: AI agents, family travel guides, health plans and small everyday tools.</p>
+  </div>
+  <ul class="index">
+    <li><a class="agents" href="#agents"><i></i><strong>AI agents</strong><small>Bug fixing and digital twins</small><b aria-hidden="true">↓</b></a></li>
+    <li><a class="travel" href="#travel"><i></i><strong>Family trips</strong><small>Zanzibar, Warsaw, Alsace, Bulgaria</small><b aria-hidden="true">↓</b></a></li>
+    <li><a class="health" href="#health"><i></i><strong>Health</strong><small>Nutrition and training plans</small><b aria-hidden="true">↓</b></a></li>
+    <li><a class="daily" href="#tools"><i></i><strong>Everyday tools</strong><small>Thoughts, radio, interview prep</small><b aria-hidden="true">↓</b></a></li>
+  </ul>
+</div>
+
+<section class="band agents" id="agents" aria-labelledby="agents-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="agents-title"><span>AI agents</span>Software that does the work</h2>
+      <p>Systems that investigate, decide and act, with a person approving the steps that matter.</p>
+    </div>
+
+    <article class="feature">
+      <div>
+        <span class="lock">Private demo</span>
+        <h3>Agentic Bug-Fixing System</h3>
+        <p>A team of agents takes a support ticket, finds the cause and prepares a tested fix. When the evidence isn't enough, it asks for help instead of guessing.</p>
+        <a class="button" href="https://lab.itamarlev.com/">Open the demo <span aria-hidden="true">↗</span></a>
+        <small class="note">Interactive demo on invented data. Needs sign-in and a password.</small>
+      </div>
+      <ol class="flow" aria-label="How it works">
+        <li><strong>Read the ticket</strong><span>A customer reports that something broke.</span></li>
+        <li><strong>Investigate</strong><span>Seven searches run at once, across logs, past tickets, documents and code.</span></li>
+        <li><strong>Propose a fix</strong><span>Two options, each with its confidence and evidence.</span></li>
+        <li><strong>Test it</strong><span>If tests fail, the agent repairs its own code and tries again.</span></li>
+        <li><strong>Open a pull request</strong><span>You approve it, then rate the result so the system learns.</span></li>
+      </ol>
+    </article>
+
+    <ul class="rows">
+      <li><a href="/ai/digital-twin-studio/">
+        <h3>Digital Twin Studio</h3>
+        <p>A step-by-step roadmap to creating your AI avatar, generating videos with agents and turning it into a SaaS business.</p>
+        <span class="meta">12 hands-on steps</span><span class="go" aria-hidden="true">↗</span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band travel" id="travel" aria-labelledby="travel-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="travel-title"><span>Family trips</span>Plans we can use on the road</h2>
+      <p>Day-by-day itineraries with places, routes and practical details, built for a phone screen.</p>
+    </div>
+    <ul class="rows route">
+      <li><a href="/zanzibar/">
+        <span class="stop" aria-hidden="true"></span>
+        <h3>Zanzibar</h3>
+        <p>A private trip plan in Hebrew and English, with day selection, checklist and budget.</p>
+        <span class="meta"><span class="lock">Access code</span></span><span class="go" aria-hidden="true">↗</span>
+      </a></li>
+      <li><a href="/warsaw/">
+        <span class="stop" aria-hidden="true"></span>
+        <h3>Warsaw</h3>
+        <p>A private city itinerary, in Hebrew.</p>
+        <span class="meta"><span class="lock">Access code</span></span><span class="go" aria-hidden="true">↗</span>
+      </a></li>
+      <li><a href="/trips/zurich-black-forest-alsace-2026/">
+        <span class="stop" aria-hidden="true"></span>
+        <h3>Zurich, Black Forest &amp; Alsace</h3>
+        <p>Eleven days, three countries. A family road trip with maps, places and flexible daily plans.</p>
+        <span class="meta">Interactive guide</span><span class="go" aria-hidden="true">↗</span>
+      </a></li>
+      <li><a href="/trips/bulgaria-2026/">
+        <span class="stop" aria-hidden="true"></span>
+        <h3>Bulgaria</h3>
+        <p>Practical routes, day-by-day plans and navigation through the country.</p>
+        <span class="meta">Travel guide</span><span class="go" aria-hidden="true">↗</span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band health" id="health" aria-labelledby="health-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="health-title"><span>Health</span>Plans for eating and training</h2>
+      <p>Structured guides in Hebrew, from a five-day reset to long-term habits.</p>
+    </div>
+    <ul class="rows">
+      <li><a href="/health/strength-and-fat-loss/">
+        <h3>Strength &amp; Fat Loss</h3>
+        <p>A personal guide: flexible fasting, vegan protein, evening habits and progress tracking.</p>
+        <span class="meta">Interactive tracker</span><span class="go" aria-hidden="true">↗</span>
+      </a></li>
+      <li><a href="/health/dash-14-day-guide/">
+        <h3>DASH, 14 days</h3>
+        <p>A two-week plan for nutrition, movement and healthier habits.</p>
+        <span class="meta">Health guide</span><span class="go" aria-hidden="true">↗</span>
+      </a></li>
+      <li><a href="/health/fmd-5-day-guide/">
+        <h3>FMD, 5 days</h3>
+        <p>A structured vegan fasting-mimicking plan.</p>
+        <span class="meta">Health guide</span><span class="go" aria-hidden="true">↗</span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band daily" id="tools" aria-labelledby="tools-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="tools-title"><span>Everyday tools</span>Small things that help daily</h2>
+      <p>For keeping track, listening and preparing.</p>
+    </div>
+    <ul class="rows">
+      <li><a href="/thoughts-assistant/">
+        <h3>Thoughts Assistant</h3>
+        <p>Capture thoughts, stay connected to people and keep the important things from slipping away.</p>
+        <span class="meta">Personal tool</span><span class="go" aria-hidden="true">↗</span>
+      </a></li>
+      <li><a href="/radio/">
+        <h3>Israeli Radio</h3>
+        <p>An ad-free directory of Israel's public, commercial and regional stations, in Hebrew.</p>
+        <span class="meta">No ads</span><span class="go" aria-hidden="true">↗</span>
+      </a></li>
+      <li><a href="/interviews/">
+        <h3>Interview Lab</h3>
+        <p>Technical interview preparation, system design and leadership insights.</p>
+        <span class="meta">Learning hub</span><span class="go" aria-hidden="true">↗</span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap about" id="about" aria-labelledby="about-title">
+  <h2 id="about-title">Build. Learn. <span>Make it useful.</span></h2>
+  <p>I'm a software engineering leader with a passion for AI, product thinking and experimenting with new ideas. This space is where experiments become practical things: sometimes a tool, sometimes a guide, sometimes an entire system.</p>
+</section>
+</main>
+
+<footer class="wrap footer"><span>© 2026 Itamar Lev · Built with curiosity.</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
